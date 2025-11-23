@@ -35,3 +35,24 @@
     --fw-bold: 700;
     --fw-italic: 400;
 }
+
+#app {
+    max-width: 1280px;
+    padding-block: 88px;
+    margin: auto;
+}
+
+
+.img-1 {
+    height: 660px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 28px;
+}
+
+img {
+    height: 350px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 28px;
+}
