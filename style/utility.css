@@ -1,4 +1,10 @@
 .pography {
     font-family: var(--font-family-sans);
-    font-size: var(--fs-paragraph);  
+    font-size: var(--fs-paragraph);
+}
+
+.line {
+    margin-block: 40px 68px;
+    border: solid 0.1px var(--line);
+   
 }

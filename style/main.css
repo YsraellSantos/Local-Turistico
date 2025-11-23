@@ -1,0 +1,22 @@
+main {
+    h4 {
+        font-weight: var(--fw-bold);
+        font-size: var(--fs-headline);
+
+        color: var(--text-headline);
+        text-transform: uppercase;
+
+    }
+
+    h2 {
+        font-size: var(--fs-h2);
+        color: var(--text-primary);
+    }
+
+    p {
+        color: var(--text-secondary);
+        font-size: var(--fs-paragraph);
+        text-align: start;
+        margin-block: 8px 64px;
+    }
+}

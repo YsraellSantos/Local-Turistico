@@ -22,6 +22,10 @@
     --accent-pink: #E5245E;
     --accent-purple: #591B98;
 
+
+    /* line */
+    --line: #BABABA;
+
     /* Typography */
     --font-family-sans: "Open Sans", sans-serif;
     --fs-h1: 36px;
