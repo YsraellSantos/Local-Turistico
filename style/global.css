@@ -36,6 +36,10 @@
     --fw-italic: 400;
 }
 
+body {
+    font-family: var(--font-family-sans);
+}
+
 #app {
     max-width: 1280px;
     padding-block: 88px;
