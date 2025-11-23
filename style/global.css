@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    /* Background & Border */
+    --background-default: #F5F4F0;
+    --border-primary: #D9D9D9;
+
+    /* Text */
+    --text-primary: #1B1B1B;
+    --text-secondary: #333333;
+    --text-tertiary: #696969;
+    --text-headline: #E1624F;
+
+    /* Accents */
+    --accent-blue: #0C51A7;
+    --accent-orange: #E95E10;
+    --accent-pink: #E5245E;
+    --accent-purple: #591B98;
+
+    /* Typography */
+    --font-family-sans: "Open Sans", sans-serif;
+    --fs-h1: 36px;
+    --fs-h2: 32px;
+    --fs-h3: 28px;
+    --fs-headline: 16px;
+    --fs-paragraph: 16px;
+    --fs-subtitle: 16px;
+
+    --fw-regular: 400;
+    --fw-bold: 700;
+    --fw-italic: 400;
+}
