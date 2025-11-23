@@ -1,0 +1,100 @@
+aside {
+    .place-card:nth-child(1) {
+        h3 {
+            font-size: var(--fs-h3);
+            font-weight: var(fw-bold);
+            color: var(--text-primary);
+            margin-top: 20px;
+        }
+
+        p {
+            color: var(--text-secondary);
+            text-align: start;
+        }
+
+        ul {
+            margin-block: 30px 48px;
+
+            span {
+                color: var(--text-secondary);
+                font-weight: var(--fw-bold);
+                font-size: var(--fs-subtitle);
+            }
+
+            li {
+                margin-left: 25px;
+            }
+
+            p {
+                color: var(--accent-blue);
+                font-size: var(--fs-paragraph);
+                font-weight: var(--fw-bold);
+
+            }
+        }
+    }
+
+    .place-card:nth-child(2) {
+        h3 {
+            font-size: var(--fs-h3);
+            font-weight: var(fw-bold);
+            color: var(--text-primary);
+            margin-top: 20px;
+        }
+
+        p {
+            color: var(--text-secondary);
+            text-align: start;
+        }
+
+        ul {
+            margin-block: 30px 48px;
+
+            span {
+                color: var(--text-secondary);
+                font-weight: var(--fw-bold);
+                font-size: var(--fs-subtitle);
+            }
+
+            li {
+                margin-left: 25px;
+            }
+
+            p {
+                color: var(--accent-blue);
+                font-size: var(--fs-paragraph);
+                font-weight: var(--fw-bold);
+
+            }
+        }
+    }
+
+    .place-card:nth-child(3) {
+        h3 {
+            font-size: var(--fs-h3);
+            font-weight: var(fw-bold);
+            color: var(--text-primary);
+            margin-top: 20px;
+        }
+
+        &:nth-child(1) p {
+            color: var(--text-secondary);
+            text-align: start;
+        }
+
+        ul {
+            margin-block: 30px 48px;
+
+            span {
+                color: var(--text-secondary);
+                font-weight: var(--fw-bold);
+                font-size: var(--fs-subtitle);
+            }
+
+            li {
+                margin-left: 25px;
+            }
+        }
+    }
+
+}
